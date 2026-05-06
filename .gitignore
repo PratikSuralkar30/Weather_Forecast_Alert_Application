@@ -1,0 +1,17 @@
+venv/
+**/__pycache__/
+*.pyc
+.env
+.DS_Store
+node_modules/
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# Do not push docs
+docs/
+
+# Ignore everything in images except temperature_forecast.png
+images/*
+!images/temperature_forecast.png
